@@ -1,0 +1,111 @@
+ :root {
+        --color-bg-primary: #f8f9fa;       
+        --color-brand-primary: #4a5568;    
+        --color-text-dark: #2d3748;        
+        --color-text-muted: #718096;       
+        --color-success: #38a169;                 
+        --color-danger: #e53e3e;           
+    }
+    body {
+        background-color: var(--color-bg-primary); 
+        font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    }
+
+    .container {
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+    }
+
+    h1, h2 {
+        font-weight: 700;
+        color: var(--color-text-dark);
+    }
+    
+    h5 {
+        font-weight: 600;
+    }
+    .card {
+        border: 1px solid #e2e8f0; 
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); 
+        transition: all 0.3s ease-in-out;
+    }
+    .post-card:hover .card {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12); 
+    }
+
+    .card-header.bg-primary {
+        background-color: var(--color-brand-primary) !important; 
+        color: white !important;
+        border-bottom: none;
+        border-top-left-radius: 11px;
+        border-top-right-radius: 11px;
+        padding: 1rem 1.25rem;
+    }
+
+    .btn-success {
+        background-color: var(--color-success);
+        border-color: var(--color-success);
+        font-weight: 500;
+        border-radius: 8px;
+        transition: background-color 0.2s, transform 0.2s;
+    }
+
+    .btn-success:hover {
+        background-color: #2f855a;
+        border-color: #2f855a;
+        transform: translateY(-1px);
+    }
+    
+    .form-control, .form-select {
+        border-radius: 8px;
+        border: 1px solid #cbd5e0; 
+        padding: 10px 15px;
+        color: var(--color-text-dark);
+    }
+
+    .form-control:focus, .form-select:focus {
+        border-color: var(--color-brand-primary);
+        box-shadow: 0 0 0 0.25rem rgba(74, 85, 104, 0.2); 
+    }
+
+
+    .card-title {
+        color: var(--color-brand-primary);
+        margin-bottom: 0.5rem;
+    }
+
+    .card-text {
+        color: var(--color-text-dark);
+        line-height: 1.6;
+        margin-bottom: 1rem;
+    }
+
+    .card-subtitle {
+        font-size: 0.85rem;
+        color: var(--color-text-muted) !important;
+        margin-top: 0.5rem;
+    }
+    
+    .delete-post-btn {
+        font-weight: 500;
+        border-radius: 6px;
+        color: var(--color-danger);
+        border-color: var(--color-danger);
+        transition: all 0.2s;
+    }
+    .delete-post-btn:hover {
+        background-color: var(--color-danger);
+        color: white;
+        border-color: var(--color-danger);
+    }
+
+    #deleteConfirmationModal .modal-content {
+        border-radius: 12px;
+    }
+    
+    #deleteConfirmationModal .modal-header.bg-danger {
+        background-color: var(--color-danger) !important;
+        color: white;
+    }
